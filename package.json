@@ -1,0 +1,17 @@
+{
+  "name": "vimeo-stremio-addon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stremio addon for public Vimeo videos with authorized MP4/HLS playback",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/vimeo.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
